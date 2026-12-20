@@ -47,7 +47,14 @@ def fetch(login):
             for d in w["contributionDays"]:
                 days[d["date"]] = d["contributionCount"]
     if os.environ.get("USING_PAT") == "true":
-        prs, label = first["contributionsCollection"]["totalPullRequestContributions"], "PRs \u00b7 52 weeks"
+        # Search finds every PR you authored in repos the token can see (work/org repos included);
+        # the contribution count is a second opinion. We take the bigger one.
+        since = (dt.date.today() - dt.timedelta(days=364)).isoformat()
+        found = gql("""query($q:String!){search(query:$q,type:ISSUE,first:1){issueCount}}""",
+                    {"q": f"author:{login} is:pr created:>={since}"})["search"]["issueCount"]
+        contrib = first["contributionsCollection"]["totalPullRequestContributions"]
+        print(f"PRs last 52 weeks: search={found} contributions={contrib}")
+        prs, label = max(found, contrib), "PRs \u00b7 52 weeks"
     else:
         prs, label = first["pullRequests"]["totalCount"], "pull requests"
     return sorted(days.items()), prs, label
