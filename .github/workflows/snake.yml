@@ -27,7 +27,9 @@ jobs:
       - name: Draw the numbers card
         run: python3 scripts/stats.py dist/stats.svg
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # optional secret STATS_TOKEN (your own token) lets it count private/work PRs too
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          USING_PAT: ${{ secrets.STATS_TOKEN != '' }}
           LOGIN: ${{ github.repository_owner }}
 
       - name: Draw the snake from the contribution graph
