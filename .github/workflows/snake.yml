@@ -21,7 +21,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      # numbers first: the snake step creates dist/ as root, so we make it ourselves before it
+      - name: Draw the numbers card
+        run: python3 scripts/stats.py dist/stats.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
 
       - name: Draw the snake from the contribution graph
         uses: Platane/snk@v3
@@ -31,12 +38,6 @@ jobs:
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#ec4899&color_dots=#161b22,#3b0f4f,#6d28d9,#a855f7,#e9d5ff
             dist/snake-light.svg?palette=github-light&color_snake=#a855f7&color_dots=#ebedf0,#e9d5ff,#c4b5fd,#a855f7,#6d28d9
-
-      - name: Draw the numbers card
-        run: python3 scripts/stats.py dist/stats.svg
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LOGIN: ${{ github.repository_owner }}
 
       - name: Save the pictures to the output branch
         uses: crazy-max/ghaction-github-pages@v4
