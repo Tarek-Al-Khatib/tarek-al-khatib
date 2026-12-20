@@ -30,9 +30,13 @@ def gql(query, variables):
 
 
 def fetch(login):
-    """Returns (list of (date, count) for every day ever, total PRs)."""
+    """Returns (list of (date, count) for every day ever, PR count, PR label).
+
+    PRs: GitHub's built-in Actions token can only see PUBLIC pull requests.
+    If you add your own token as the repo secret STATS_TOKEN (USING_PAT=true),
+    private/organization PRs are counted too, for the last 52 weeks."""
     first = gql("""query($l:String!){user(login:$l){pullRequests{totalCount}
-                 contributionsCollection{contributionYears}}}""", {"l": login})["user"]
+                 contributionsCollection{contributionYears totalPullRequestContributions}}}""", {"l": login})["user"]
     days = {}
     for year in first["contributionsCollection"]["contributionYears"]:
         cal = gql("""query($l:String!,$f:DateTime,$t:DateTime){user(login:$l){
@@ -42,17 +46,21 @@ def fetch(login):
         for w in cal["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]:
             for d in w["contributionDays"]:
                 days[d["date"]] = d["contributionCount"]
-    return sorted(days.items()), first["pullRequests"]["totalCount"]
+    if os.environ.get("USING_PAT") == "true":
+        prs, label = first["contributionsCollection"]["totalPullRequestContributions"], "PRs \u00b7 52 weeks"
+    else:
+        prs, label = first["pullRequests"]["totalCount"], "pull requests"
+    return sorted(days.items()), prs, label
 
 
 def demo():
     today = dt.date.today()
     days = [((today - dt.timedelta(i)).isoformat(), max(0, int(random.gauss(3, 3)))) for i in range(700)]
-    return sorted(days), 51
+    return sorted(days), 51, "pull requests"
 
 
 # ----------------------------- the numbers ---------------------------------
-def numbers(days, prs):
+def numbers(days, prs, prlabel):
     today = dt.date.today().isoformat()
     days = [(d, c) for d, c in days if d <= today]
     counts = [c for _, c in days]
@@ -70,7 +78,7 @@ def numbers(days, prs):
     best = max(counts) if counts else 0
     last = counts[-364:]
     weeks = [sum(last[k:k + 7]) for k in range(0, len(last), 7)]
-    return dict(year=year, alltime=alltime, cur=cur, longest=longest, prs=prs, best=best), weeks
+    return dict(year=year, alltime=alltime, cur=cur, longest=longest, prs=prs, prlabel=prlabel, best=best), weeks
 
 
 # ----------------------------- the drawing ---------------------------------
@@ -84,7 +92,7 @@ def svg(n, weeks):
              ("\u2728", fmt(n["alltime"]), "all time"),
              ("\u26A1", f'{n["cur"]}d', "current streak"),
              ("\U0001F3C6", f'{n["longest"]}d', "longest streak"),
-             ("\U0001F500", fmt(n["prs"]), "pull requests"),
+             ("\U0001F500", fmt(n["prs"]), n["prlabel"]),
              ("\U0001F4A5", fmt(n["best"]), "best day")]
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
          f'aria-label="{n["year"]} contributions this year, {n["alltime"]} all time, {n["cur"]} day streak">']
@@ -127,8 +135,8 @@ def svg(n, weeks):
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "stats.svg"
-    days, prs = demo() if "--demo" in sys.argv else fetch(os.environ["LOGIN"])
-    n, weeks = numbers(days, prs)
+    days, prs, prlabel = demo() if "--demo" in sys.argv else fetch(os.environ["LOGIN"])
+    n, weeks = numbers(days, prs, prlabel)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     open(out, "w", encoding="utf-8").write(svg(n, weeks))
     print("wrote", out, n)
