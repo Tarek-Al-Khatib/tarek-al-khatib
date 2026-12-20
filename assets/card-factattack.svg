@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="Fact Attack project">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150a2b"/><stop offset="1" stop-color="#0b0618"/></linearGradient></defs>
+<style>.g{animation:g 4s ease-in-out infinite}@keyframes g{0%,100%{stroke-opacity:.5}50%{stroke-opacity:1}}</style>
+<rect x="1.5" y="1.5" width="397" height="197" rx="16" fill="url(#bg)"/>
+<rect class="g" x="1.5" y="1.5" width="397" height="197" rx="16" fill="none" stroke="url(#b)" stroke-width="2"/>
+<text x="24" y="50" font-size="28">🧠</text>
+<text x="64" y="47" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#f3e8ff">Fact Attack</text>
+<text x="376" y="45" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a78bfa">view repo →</text>
+<text x="24" y="86" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15" fill="#d8cdf0">Quiz platform for React, Laravel and</text>
+<text x="24" y="108" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15" fill="#d8cdf0">SQL with instant scoring, dynamic</text>
+<text x="24" y="130" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15" fill="#d8cdf0">quizzes and JWT login.</text>
+<rect x="24" y="160" width="58" height="24" rx="12" fill="#a855f7" fill-opacity=".18" stroke="#a855f7" stroke-opacity=".6"/>
+<text x="53" y="176" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e9d5ff">React</text>
+<rect x="90.0" y="160" width="73" height="24" rx="12" fill="#a855f7" fill-opacity=".18" stroke="#a855f7" stroke-opacity=".6"/>
+<text x="127" y="176" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e9d5ff">Express</text>
+<rect x="171.2" y="160" width="73" height="24" rx="12" fill="#a855f7" fill-opacity=".18" stroke="#a855f7" stroke-opacity=".6"/>
+<text x="208" y="176" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e9d5ff">MongoDB</text>
+</svg>
