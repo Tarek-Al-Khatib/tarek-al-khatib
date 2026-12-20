@@ -20,7 +20,7 @@
 <p align="center"><picture><img src="assets/about.svg" width="100%" alt="About me: Opening, HTML and CSS days; Middlegame, full-stack every day; Endgame, AI tools and automation" /></picture></p>
 
 <!-- LIVE NUMBERS (updated nightly) -->
-<p align="center"><picture><img src="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/output/stats.svg" width="100%" alt="My GitHub numbers" /></picture></p>
+<p align="center"><picture><img src="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/refs/heads/output/stats.svg" width="100%" alt="My GitHub numbers" /></picture></p>
 
 <!-- PROJECTS (clickable cards) -->
 <p align="center">
@@ -37,9 +37,9 @@
 <!-- SNAKE (updated nightly) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/output/snake-light.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/refs/heads/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/refs/heads/output/snake-light.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Tarek-Al-Khatib/tarek-al-khatib/refs/heads/output/snake-dark.svg" />
   </picture>
 </p>
 
