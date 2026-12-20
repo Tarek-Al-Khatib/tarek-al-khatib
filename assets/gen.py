@@ -4,6 +4,7 @@ Run:  python3 gen.py      -> rewrites the SVGs next to this file
 
 Files made (all go in the repo's assets/ folder):
   header.svg            animated night-sky banner with name, typing text and an owl
+  about.svg             "the game so far": pawn -> knight -> queen story banner
   card-workwise.svg     project card
   card-prwatchdog.svg   project card
   card-factattack.svg   project card
@@ -144,6 +145,79 @@ def header():
     return "\n".join(p)
 
 
+ABOUT = [  # (chess piece, phase, caption) -- the "about me" story, left to right
+    ("\u265f\ufe0e", "OPENING", "HTML & CSS days"),
+    ("\u265e\ufe0e", "MIDDLEGAME", "Full-stack, every day"),
+    ("\u265b\ufe0e", "ENDGAME", "AI tools & automation"),
+]
+
+
+def about():
+    W, H = 1200, 330
+    xs, py = [200, 600, 1000], 150  # station centres
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+         f'aria-label="About me: ' + escape("; ".join(f"{a[1].title()}: {a[2]}" for a in ABOUT)) + '">']
+    p.append(f'''<defs>
+  <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0618"/><stop offset="1" stop-color="#1b0b38"/></linearGradient>
+  <linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0abfc"/><stop offset="1" stop-color="{PURPLE}"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="{PURPLE}" stop-opacity=".55"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/></radialGradient>
+  <pattern id="chk" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#1e0d3a"/><rect width="10" height="10" fill="#2a1450"/><rect x="10" y="10" width="10" height="10" fill="#2a1450"/></pattern>
+  <clipPath id="fr2"><rect width="{W}" height="{H}" rx="18"/></clipPath>
+</defs>
+<style>
+  .tw{{animation:tw 3s ease-in-out infinite}} @keyframes tw{{0%,100%{{opacity:.2}}50%{{opacity:.9}}}}
+  .pop{{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.2,1.6,.4,1) forwards}}
+  @keyframes pop{{from{{opacity:0;transform:scale(.4)}}to{{opacity:1;transform:scale(1)}}}}
+  .pulse{{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}}
+  @keyframes pulse{{0%,100%{{transform:scale(1);opacity:.7}}50%{{transform:scale(1.15);opacity:1}}}}
+  .rise{{animation:rise 4s linear infinite;opacity:0}}
+  @keyframes rise{{0%{{opacity:0;transform:translateY(0)}}20%{{opacity:1}}100%{{opacity:0;transform:translateY(-70px)}}}}
+  .spin{{transform-box:view-box;animation:spin 6s linear infinite}}
+  @keyframes spin{{to{{transform:rotate(360deg)}}}}
+  .spark{{transform-box:fill-box;transform-origin:center;animation:spark 2.4s ease-in-out infinite}}
+  @keyframes spark{{0%,100%{{opacity:0;transform:scale(.3)}}50%{{opacity:1;transform:scale(1)}}}}
+</style>''')
+    p.append('<g clip-path="url(#fr2)">')
+    p.append(f'<rect width="{W}" height="{H}" fill="url(#sky2)"/>')
+    for _ in range(45):
+        p.append(f'<circle class="tw" style="animation-delay:{random.uniform(0,3):.2f}s" cx="{random.uniform(0,W):.0f}" '
+                 f'cy="{random.uniform(0,H):.0f}" r="{random.choice([.6,.9,1.2])}" fill="#fff"/>')
+    p.append(f'<text x="40" y="44" font-family="{MONO}" font-size="14" fill="#a78bfa" letter-spacing="4">\u265e THE GAME SO FAR</text>')
+    # the knight's path between stations (L-shaped hops), with a travelling spark
+    path = f"M{xs[0]},{py} L{xs[0]+130},{py} L{xs[0]+130},{py-55} L{xs[1]-130},{py-55} L{xs[1]-130},{py} L{xs[1]},{py} " \
+           f"L{xs[1]+130},{py} L{xs[1]+130},{py+55} L{xs[2]-130},{py+55} L{xs[2]-130},{py} L{xs[2]},{py}"
+    p.append(f'<path id="kp" d="{path}" fill="none" stroke="{PURPLE}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 8">'
+             f'<animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>')
+    p.append(f'<circle r="6" fill="{PINK}"><animateMotion dur="5s" repeatCount="indefinite" begin="1.8s"><mpath href="#kp"/></animateMotion></circle>')
+    p.append(f'<circle r="14" fill="{PINK}" opacity=".25"><animateMotion dur="5s" repeatCount="indefinite" begin="1.8s"><mpath href="#kp"/></animateMotion></circle>')
+    for i, (piece, phase, cap) in enumerate(ABOUT):
+        x, d = xs[i], 0.3 + i * 0.45
+        p.append(f'<g class="pop" style="animation-delay:{d:.2f}s">')
+        p.append(f'<circle class="pulse" cx="{x}" cy="{py}" r="95" fill="url(#halo)"/>')
+        p.append(f'<rect x="{x-58}" y="{py-58}" width="116" height="116" rx="22" fill="url(#chk)" stroke="{PURPLE}" stroke-width="2" stroke-opacity=".8"/>')
+        p.append(f'<text x="{x}" y="{py+30}" text-anchor="middle" font-size="84" fill="url(#pc)">{piece}</text>')
+        p.append(f'<text x="{x}" y="{py+104}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#a78bfa" letter-spacing="4">{phase}</text>')
+        p.append(f'<text x="{x}" y="{py+134}" text-anchor="middle" font-family="{SANS}" font-size="22" font-weight="700" fill="#f3e8ff">{escape(cap)}</text>')
+        p.append('</g>')
+    # little scenes around each piece
+    ox = xs[0]  # opening: code tags floating up
+    for k, (tag, dx) in enumerate([("</>", -88), ("{ }", 84), ("<h1>", -70), ("css", 92)]):
+        p.append(f'<text class="rise" style="animation-delay:{k*1:.1f}s" x="{ox+dx}" y="{py+40}" text-anchor="middle" '
+                 f'font-family="{MONO}" font-size="15" fill="{CYAN}">{escape(tag)}</text>')
+    mx = xs[1]  # middlegame: front-end and back-end dots orbiting the knight
+    for k, (col, r) in enumerate([(CYAN, 80), (PINK, 80), ("#fbbf24", 80)]):
+        p.append(f'<g style="transform-origin:{mx}px {py}px;animation:spin 6s linear infinite;animation-delay:-{k*2}s">'
+                 f'<circle cx="{mx+r}" cy="{py}" r="6" fill="{col}"/></g>')
+    qx = xs[2]  # endgame: AI sparkles around the queen
+    for k, (dx, dy, s) in enumerate([(-80, -50, 18), (78, -40, 14), (-70, 50, 12), (86, 46, 20), (0, -84, 14)]):
+        p.append(f'<text class="spark" style="animation-delay:{k*0.45:.2f}s" x="{qx+dx}" y="{py+dy}" text-anchor="middle" '
+                 f'font-size="{s}" fill="#fde68a">\u2726</text>')
+    p.append('</g>')
+    p.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="none" stroke="{PURPLE}" stroke-opacity=".45" stroke-width="2"/>')
+    p.append('</svg>')
+    return "\n".join(p)
+
+
 def card(c):
     W, H = 400, 200
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{escape(c["title"])} project">']
@@ -196,7 +270,7 @@ def footer():
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    files = {"header.svg": header(), "footer.svg": footer()}
+    files = {"header.svg": header(), "about.svg": about(), "footer.svg": footer()}
     for c in CARDS:
         files[c["file"]] = card(c)
     for name, svg in files.items():

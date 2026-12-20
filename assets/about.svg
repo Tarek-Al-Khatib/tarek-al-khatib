@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="About me: Opening: HTML &amp; CSS days; Middlegame: Full-stack, every day; Endgame: AI tools &amp; automation">
+<defs>
+  <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0618"/><stop offset="1" stop-color="#1b0b38"/></linearGradient>
+  <linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0abfc"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#a855f7" stop-opacity=".55"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  <pattern id="chk" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#1e0d3a"/><rect width="10" height="10" fill="#2a1450"/><rect x="10" y="10" width="10" height="10" fill="#2a1450"/></pattern>
+  <clipPath id="fr2"><rect width="1200" height="330" rx="18"/></clipPath>
+</defs>
+<style>
+  .tw{animation:tw 3s ease-in-out infinite} @keyframes tw{0%,100%{opacity:.2}50%{opacity:.9}}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.2,1.6,.4,1) forwards}
+  @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.15);opacity:1}}
+  .rise{animation:rise 4s linear infinite;opacity:0}
+  @keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-70px)}}
+  .spin{transform-box:view-box;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .spark{transform-box:fill-box;transform-origin:center;animation:spark 2.4s ease-in-out infinite}
+  @keyframes spark{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+</style>
+<g clip-path="url(#fr2)">
+<rect width="1200" height="330" fill="url(#sky2)"/>
+<circle class="tw" style="animation-delay:2.14s" cx="1082" cy="96" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.19s" cx="468" cy="287" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.08s" cx="514" cy="91" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.84s" cx="62" cy="218" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.81s" cx="299" cy="88" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.95s" cx="928" cy="259" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.65s" cx="974" cy="208" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.65s" cx="863" cy="16" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.23s" cx="738" cy="46" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.46s" cx="1094" cy="182" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.42s" cx="412" cy="98" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.22s" cx="783" cy="134" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.90s" cx="669" cy="130" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.93s" cx="90" cy="165" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.65s" cx="544" cy="110" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.28s" cx="657" cy="81" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.03s" cx="109" cy="79" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.43s" cx="243" cy="7" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.15s" cx="895" cy="69" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.01s" cx="74" cy="92" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.38s" cx="604" cy="208" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.28s" cx="1076" cy="127" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.34s" cx="1145" cy="280" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.38s" cx="510" cy="252" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.90s" cx="588" cy="24" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.57s" cx="1167" cy="82" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.67s" cx="182" cy="321" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.82s" cx="866" cy="214" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.26s" cx="932" cy="0" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.70s" cx="1104" cy="213" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.89s" cx="752" cy="174" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.10s" cx="135" cy="23" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.83s" cx="230" cy="86" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.00s" cx="645" cy="329" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.88s" cx="773" cy="292" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.58s" cx="656" cy="10" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.11s" cx="369" cy="7" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.65s" cx="777" cy="27" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.00s" cx="1110" cy="75" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:2.09s" cx="862" cy="120" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.59s" cx="956" cy="244" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.20s" cx="595" cy="66" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.69s" cx="266" cy="251" r="0.9" fill="#fff"/>
+<circle class="tw" style="animation-delay:0.33s" cx="748" cy="201" r="0.6" fill="#fff"/>
+<circle class="tw" style="animation-delay:1.46s" cx="1092" cy="19" r="1.2" fill="#fff"/>
+<text x="40" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a78bfa" letter-spacing="4">♞ THE GAME SO FAR</text>
+<path id="kp" d="M200,150 L330,150 L330,95 L470,95 L470,150 L600,150 L730,150 L730,205 L870,205 L870,150 L1000,150" fill="none" stroke="#a855f7" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#ec4899"><animateMotion dur="5s" repeatCount="indefinite" begin="1.8s"><mpath href="#kp"/></animateMotion></circle>
+<circle r="14" fill="#ec4899" opacity=".25"><animateMotion dur="5s" repeatCount="indefinite" begin="1.8s"><mpath href="#kp"/></animateMotion></circle>
+<g class="pop" style="animation-delay:0.30s">
+<circle class="pulse" cx="200" cy="150" r="95" fill="url(#halo)"/>
+<rect x="142" y="92" width="116" height="116" rx="22" fill="url(#chk)" stroke="#a855f7" stroke-width="2" stroke-opacity=".8"/>
+<text x="200" y="180" text-anchor="middle" font-size="84" fill="url(#pc)">♟︎</text>
+<text x="200" y="254" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a78bfa" letter-spacing="4">OPENING</text>
+<text x="200" y="284" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f3e8ff">HTML &amp; CSS days</text>
+</g>
+<g class="pop" style="animation-delay:0.75s">
+<circle class="pulse" cx="600" cy="150" r="95" fill="url(#halo)"/>
+<rect x="542" y="92" width="116" height="116" rx="22" fill="url(#chk)" stroke="#a855f7" stroke-width="2" stroke-opacity=".8"/>
+<text x="600" y="180" text-anchor="middle" font-size="84" fill="url(#pc)">♞︎</text>
+<text x="600" y="254" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a78bfa" letter-spacing="4">MIDDLEGAME</text>
+<text x="600" y="284" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f3e8ff">Full-stack, every day</text>
+</g>
+<g class="pop" style="animation-delay:1.20s">
+<circle class="pulse" cx="1000" cy="150" r="95" fill="url(#halo)"/>
+<rect x="942" y="92" width="116" height="116" rx="22" fill="url(#chk)" stroke="#a855f7" stroke-width="2" stroke-opacity=".8"/>
+<text x="1000" y="180" text-anchor="middle" font-size="84" fill="url(#pc)">♛︎</text>
+<text x="1000" y="254" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a78bfa" letter-spacing="4">ENDGAME</text>
+<text x="1000" y="284" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f3e8ff">AI tools &amp; automation</text>
+</g>
+<text class="rise" style="animation-delay:0.0s" x="112" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">&lt;/&gt;</text>
+<text class="rise" style="animation-delay:1.0s" x="284" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">{ }</text>
+<text class="rise" style="animation-delay:2.0s" x="130" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">&lt;h1&gt;</text>
+<text class="rise" style="animation-delay:3.0s" x="292" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">css</text>
+<g style="transform-origin:600px 150px;animation:spin 6s linear infinite;animation-delay:-0s"><circle cx="680" cy="150" r="6" fill="#22d3ee"/></g>
+<g style="transform-origin:600px 150px;animation:spin 6s linear infinite;animation-delay:-2s"><circle cx="680" cy="150" r="6" fill="#ec4899"/></g>
+<g style="transform-origin:600px 150px;animation:spin 6s linear infinite;animation-delay:-4s"><circle cx="680" cy="150" r="6" fill="#fbbf24"/></g>
+<text class="spark" style="animation-delay:0.00s" x="920" y="100" text-anchor="middle" font-size="18" fill="#fde68a">✦</text>
+<text class="spark" style="animation-delay:0.45s" x="1078" y="110" text-anchor="middle" font-size="14" fill="#fde68a">✦</text>
+<text class="spark" style="animation-delay:0.90s" x="930" y="200" text-anchor="middle" font-size="12" fill="#fde68a">✦</text>
+<text class="spark" style="animation-delay:1.35s" x="1086" y="196" text-anchor="middle" font-size="20" fill="#fde68a">✦</text>
+<text class="spark" style="animation-delay:1.80s" x="1000" y="66" text-anchor="middle" font-size="14" fill="#fde68a">✦</text>
+</g>
+<rect x="1" y="1" width="1198" height="328" rx="18" fill="none" stroke="#a855f7" stroke-opacity=".45" stroke-width="2"/>
+</svg>
