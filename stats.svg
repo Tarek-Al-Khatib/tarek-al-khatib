@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="1019 contributions this year, 2824 all time, 3 day streak">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150a2b"/><stop offset="1" stop-color="#0b0618"/></linearGradient>
+<linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+</defs>
+<style>
+ .up{opacity:0;animation:up .7s ease-out forwards}
+ @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+ .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s ease-out forwards}
+ @keyframes grow{to{transform:scaleY(1)}}
+</style>
+<rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#a855f7" stroke-opacity=".45" stroke-width="2"/>
+<g class="up" style="animation-delay:0.00s"><text x="133" y="62" text-anchor="middle" font-size="26">🔥</text><text x="133" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">1,019</text><text x="133" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">THIS YEAR</text></g>
+<g class="up" style="animation-delay:0.15s"><text x="320" y="62" text-anchor="middle" font-size="26">✨</text><text x="320" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">2,824</text><text x="320" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">ALL TIME</text></g>
+<line x1="227" y1="40" x2="227" y2="150" stroke="#a855f7" stroke-opacity=".2"/>
+<g class="up" style="animation-delay:0.30s"><text x="507" y="62" text-anchor="middle" font-size="26">⚡</text><text x="507" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">3d</text><text x="507" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">CURRENT STREAK</text></g>
+<line x1="413" y1="40" x2="413" y2="150" stroke="#a855f7" stroke-opacity=".2"/>
+<g class="up" style="animation-delay:0.45s"><text x="693" y="62" text-anchor="middle" font-size="26">🏆</text><text x="693" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">25d</text><text x="693" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">LONGEST STREAK</text></g>
+<line x1="600" y1="40" x2="600" y2="150" stroke="#a855f7" stroke-opacity=".2"/>
+<g class="up" style="animation-delay:0.60s"><text x="880" y="62" text-anchor="middle" font-size="26">🔀</text><text x="880" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">476</text><text x="880" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">PRS · 52 WEEKS</text></g>
+<line x1="787" y1="40" x2="787" y2="150" stroke="#a855f7" stroke-opacity=".2"/>
+<g class="up" style="animation-delay:0.75s"><text x="1067" y="62" text-anchor="middle" font-size="26">💥</text><text x="1067" y="118" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="url(#num)">64</text><text x="1067" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#a78bfa" letter-spacing="1">BEST DAY</text></g>
+<line x1="973" y1="40" x2="973" y2="150" stroke="#a855f7" stroke-opacity=".2"/>
+<rect class="grow" style="animation-delay:0.900s" x="41.5" y="268.0" width="18.5" height="2.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.915s" x="63.0" y="260.1" width="18.5" height="9.9" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.930s" x="84.6" y="251.3" width="18.5" height="18.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.945s" x="106.1" y="262.3" width="18.5" height="7.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.960s" x="127.7" y="262.3" width="18.5" height="7.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.975s" x="149.2" y="252.4" width="18.5" height="17.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.990s" x="170.7" y="257.9" width="18.5" height="12.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.005s" x="192.3" y="257.9" width="18.5" height="12.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.020s" x="213.8" y="262.3" width="18.5" height="7.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.035s" x="235.3" y="266.7" width="18.5" height="3.3" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.050s" x="256.9" y="266.7" width="18.5" height="3.3" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.065s" x="278.4" y="264.5" width="18.5" height="5.5" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.080s" x="300.0" y="259.0" width="18.5" height="11.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.095s" x="321.5" y="262.3" width="18.5" height="7.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.110s" x="343.0" y="257.9" width="18.5" height="12.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.125s" x="364.6" y="263.4" width="18.5" height="6.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.140s" x="386.1" y="261.2" width="18.5" height="8.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.155s" x="407.7" y="260.1" width="18.5" height="9.9" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.170s" x="429.2" y="257.9" width="18.5" height="12.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.185s" x="450.7" y="251.3" width="18.5" height="18.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.200s" x="472.3" y="261.2" width="18.5" height="8.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.215s" x="493.8" y="264.5" width="18.5" height="5.5" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.230s" x="515.3" y="261.2" width="18.5" height="8.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.245s" x="536.9" y="264.5" width="18.5" height="5.5" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.260s" x="558.4" y="259.0" width="18.5" height="11.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.275s" x="580.0" y="259.0" width="18.5" height="11.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.290s" x="601.5" y="252.4" width="18.5" height="17.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.305s" x="623.0" y="256.8" width="18.5" height="13.2" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.320s" x="644.6" y="250.2" width="18.5" height="19.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.335s" x="666.1" y="249.1" width="18.5" height="20.9" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.350s" x="687.7" y="256.8" width="18.5" height="13.2" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.365s" x="709.2" y="254.6" width="18.5" height="15.4" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.380s" x="730.7" y="252.4" width="18.5" height="17.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.395s" x="752.3" y="245.9" width="18.5" height="24.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.410s" x="773.8" y="238.2" width="18.5" height="31.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.425s" x="795.3" y="180.0" width="18.5" height="90.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.440s" x="816.9" y="245.9" width="18.5" height="24.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.455s" x="838.4" y="240.4" width="18.5" height="29.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.470s" x="860.0" y="254.6" width="18.5" height="15.4" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.485s" x="881.5" y="252.4" width="18.5" height="17.6" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.500s" x="903.0" y="253.5" width="18.5" height="16.5" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.515s" x="924.6" y="227.2" width="18.5" height="42.8" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.530s" x="946.1" y="221.7" width="18.5" height="48.3" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.545s" x="967.7" y="228.3" width="18.5" height="41.7" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.560s" x="989.2" y="200.9" width="18.5" height="69.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.575s" x="1010.7" y="233.8" width="18.5" height="36.2" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.590s" x="1032.3" y="215.1" width="18.5" height="54.9" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.605s" x="1053.8" y="245.9" width="18.5" height="24.1" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.620s" x="1075.3" y="214.0" width="18.5" height="56.0" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.635s" x="1096.9" y="208.5" width="18.5" height="61.5" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.650s" x="1118.4" y="237.1" width="18.5" height="32.9" rx="2" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.665s" x="1140.0" y="230.5" width="18.5" height="39.5" rx="2" fill="url(#bar)"/>
+<line x1="40" y1="270.5" x2="1160" y2="270.5" stroke="#a855f7" stroke-opacity=".35"/>
+<text x="1160" y="288" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6b5b95">last 52 weeks · updated Dec 26, 2026</text>
+</svg>
